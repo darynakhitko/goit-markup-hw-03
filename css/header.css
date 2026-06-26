@@ -1,8 +1,19 @@
+.header {
+  border-bottom: 1px solid #e7e9fc;
+}
+
+.header .container {
+  display: flex;
+  align-items: center;
+}
+
 .logo {
+  margin-right: 76px;
+
   font-family: "Raleway", sans-serif;
   font-weight: 700;
   font-size: 18px;
-  line-height: 1.33;
+  line-height: 1.17;
   letter-spacing: 0.03em;
   text-transform: uppercase;
   color: #2e2f42;
@@ -12,7 +23,23 @@
   color: #4d5ae5;
 }
 
-.nav a {
+.nav {
+  display: flex;
+  align-items: center;
+}
+
+.nav ul {
+  display: flex;
+  gap: 40px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.nav-link {
+  display: block;
+  padding: 24px 0;
+
   font-weight: 500;
   font-size: 16px;
   line-height: 1.5;
@@ -24,12 +51,29 @@
 .nav .nav-link:focus {
   color: #404bbf;
 }
+
 .nav .nav-link:active {
   color: #404bbf;
   text-decoration: underline;
 }
 
-.address a {
+.address {
+  margin-left: auto;
+  font-style: normal;
+}
+
+.address ul {
+  display: flex;
+  gap: 40px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.address-link {
+  display: block;
+  padding: 24px 0;
+
   font-weight: 400;
   font-size: 16px;
   line-height: 1.5;
@@ -40,21 +84,4 @@
 .address .address-link:hover,
 .address .address-link:focus {
   color: #404bbf;
-}
-
-.header .container {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  height: 72px;
-}
-
-.nav ul {
-  display: flex;
-  gap: 40px;
-}
-
-.address ul {
-  display: flex;
-  gap: 40px;
 }
